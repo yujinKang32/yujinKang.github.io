@@ -1,6 +1,20 @@
 ---
 ---
 
+@inproceedings{kang-cho-2027-relic,
+    title = "Reasoning over Broken Joins: How {LLMs} Handle Integrity Violations in Multi-table Inputs",
+    author = "Kang, Yujin and Cho, Yoon-Sik",
+    booktitle = "International Conference on Learning Representations",
+    year = "2027",
+    url = "https://openreview.net/forum?id=FRVIY6igvD",
+    abbr = {ICLR},
+    selected = {true},
+    bibtex_show = {true},
+    html = "https://openreview.net/forum?id=FRVIY6igvD",
+    pdf = "https://openreview.net/pdf?id=FRVIY6igvD",
+    abstract = "Large language models are increasingly used to query multi-table relational data. The correctness of such queries depends on integrity constraints such as key uniqueness and referential integrity, yet these constraints are frequently violated in practice. On such corrupted inputs, a model should detect the violation and disclose it rather than answer silently. Existing evaluations on such corrupted inputs score only the final output. They therefore cannot distinguish a model that misses a violation from one that detects it but answers without disclosing it. We introduce RELIC, a dataset of approximately 16,000 multi-table instances in which six violation types are injected at controlled severities into integrity-verified synthetic table pairs. We define the silent failure rate (SFR) as the fraction of corrupted instances that a model answers without disclosing the violation. We further decompose silent failures by whether the model detects the violation in its reasoning trace. SFR exceeds 84\% for all 20 models and 97\% for all three frontier models despite clean accuracy of up to 98.3\%. Detection increases with model capability and reasoning budget while disclosure does not. Prompt-level interventions elicit disclosure of duplicated primary keys from reasoning models but leave most orphaned foreign keys undisclosed. Model scaling and prompt-level interventions therefore fail to mitigate silent failures consistently across violation types. RELIC enables fine-grained attribution of silent failures to detection or disclosure for each violation type, facilitating the development of LLMs that handle integrity violations reliably."
+}
+
 @inproceedings{kang-park-cho-2026-sae,
     title = "What Do {SAE} Features Encode? Evidence from Human Neural Activity",
     author = "Kang, Yujin and Park, Hyojin and Cho, Yoon-Sik",
